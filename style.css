@@ -1,0 +1,43 @@
+.container,.container1,.container2{
+  width: 200px;
+    height: 200px;
+    border: 2px solid rgb(82, 82, 82);
+    background-color:white;
+    position: relative;
+    gap: 10%;
+    border-radius: 2px;
+    
+}
+
+.image{
+    width: 60px;
+    display: block;
+    margin: auto;
+}
+
+h2{
+  text-align:center;
+  margin: auto;
+}
+
+p{
+    text-align: center;
+}
+
+.btn{
+    border-radius: 20px;
+    color: white;
+    background-color: black;
+    display: block;
+    margin: auto;
+    width: 150px;
+}
+
+
+.box{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 250px;
+}
+
